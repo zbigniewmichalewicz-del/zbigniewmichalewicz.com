@@ -179,6 +179,12 @@
     @media (max-width: 600px) {
       .gallery { grid-template-columns: 1fr; }
       .hero h1 { font-size: 1.6rem; }
+      /* Years: one swipeable row instead of a tall block */
+      .year-nav { padding: 10px 0; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+      .year-nav::-webkit-scrollbar { display: none; }
+      .year-nav .inner-nav { flex-wrap: nowrap; width: max-content; padding: 0 24px; }
+      .year-nav a { flex: none; }
+      .year-section { scroll-margin-top: 116px; }
     }
   </style>
 </head>
