@@ -392,9 +392,18 @@
       header.hero .contact { justify-content: center; }
       .about-grid { grid-template-columns: 1fr; }
     }
+    /* Menu: one swipeable row when the links don't fit */
+    @media (max-width: 900px) {
+      nav .inner { gap: 12px; }
+      nav .brand { flex: none; }
+      nav ul { flex-wrap: nowrap; min-width: 0; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      nav ul::-webkit-scrollbar { display: none; }
+      nav ul li { flex: none; }
+    }
     @media (max-width: 600px) {
       header.hero h1 { font-size: 1.9rem; }
       nav .brand { display: none; }
+      nav .inner { padding: 0 12px; }
     }
   </style>
 </head>
